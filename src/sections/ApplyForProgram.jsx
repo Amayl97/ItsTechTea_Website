@@ -4,7 +4,7 @@ import iconHeart from "../../public/heartIcon.jpg";
 function ApplyForProgram(){
     const openForm = () => {
         window.open(
-            "LINK TO THE FORM",
+            "https://docs.google.com/forms/d/e/1FAIpQLSdGXxLTPJAVDaatflKdG0FGzGa6g8HZP6RDR6iQIDteTypcBg/viewform?usp=publish-editor",
             "_blank"
         );
     };

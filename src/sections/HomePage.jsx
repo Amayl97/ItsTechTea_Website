@@ -8,7 +8,7 @@ import iconHeart from "../../public/heartIcon.jpg";
 function HomePage() {
   const openInstaChannel = () => {
     window.open(
-      "INSTA CHANEL LINK",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdGXxLTPJAVDaatflKdG0FGzGa6g8HZP6RDR6iQIDteTypcBg/viewform?usp=publish-editor",
       "_blank"
     )
   }
