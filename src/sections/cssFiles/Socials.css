@@ -1,0 +1,79 @@
+#jointheclub{
+    min-height: 50vh;
+    width: 100%;
+    margin-top: 50px;
+}
+
+#jointheclub h2{
+    color: #FF99BE;
+    font-family: sans-serif;
+    font-style: oblique;
+    font-size: 7vh;
+    margin-left:26%;
+    padding: 30px 0px 20px 0px;
+}
+
+.socials{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    margin-top:50%;
+    box-shadow: 0 0 10px #C2E1FC;
+    background: yellow;
+}
+
+.socials img{
+    border: none;
+    border-radius: 50%;
+}
+
+@media screen and (max-width: 768px){
+
+    #jointheclub h2{
+        margin-left: 0;
+        text-align: center;
+        font-size: 5vh;
+    }
+
+    .socials{
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .logo{
+        width: 80px;
+        height: 80px;
+        margin-top: 0;
+    }
+}
+@media screen and (max-width: 480px){
+
+    #jointheclub{
+        margin-top: 30px;
+    }
+
+    #jointheclub h2{
+        margin-left: 0;
+        text-align: center;
+        font-size: 4vh;
+        padding: 15px 0;
+    }
+
+    .socials{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo{
+        width: 65px;
+        height: 65px;
+        margin-top: 0;
+    }
+}

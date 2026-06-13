@@ -1,0 +1,18 @@
+.motoCont {
+  width: 100%;
+  overflow: hidden;
+  background: #96CBFC;
+  padding: 20px 0;
+}
+
+.movingText {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+}
+
+.movingText span {
+  margin-right: 50px;
+  flex-shrink: 0;
+  font-size: 20px;
+}

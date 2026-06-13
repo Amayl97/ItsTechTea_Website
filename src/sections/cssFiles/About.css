@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#about{
+    width: 100%;
+    min-height: 70vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+
+    overflow-x: hidden;
+}
+
+.aboutCont{
+    width: min(900px, 100%);
+    background-color: #FFC2D9;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 2px 5px 5px rgba(87, 88, 89, 0.402);
+}
+
+/* ---------- TOP BAR ---------- */
+
+.btnsBg{
+    background-color: #FF99BE;
+    padding: 10px 15px;
+}
+
+.styledBtns{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.styleBtn1,
+.styleBtn2,
+.styleBtn3{
+    width: 10px;
+    height: 10px;
+
+    border: none;
+    border-radius: 50%;
+}
+
+.styleBtn1{
+    background-color: red;
+}
+
+.styleBtn2{
+    background-color: yellow;
+}
+
+.styleBtn3{
+    background-color: green;
+}
+
+/* ---------- CONTENT ---------- */
+
+.aboutText{
+    background: white;
+
+    margin: 10px;
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+.aboutText h1{
+    color: #4E8BC4;
+
+    text-align: center;
+
+    font-size: clamp(2rem, 5vw, 4rem);
+
+    margin-bottom: 20px;
+}
+
+.aboutText p{
+    text-align: center;
+
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+
+    line-height: 1.8;
+
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+/* ---------- TABLET ---------- */
+
+@media screen and (max-width: 768px){
+
+    #about{
+        padding: 30px 15px;
+    }
+
+    .aboutCont{
+        width: 100%;
+    }
+
+    .aboutText{
+        padding: 18px;
+    }
+}
+
+/* ---------- MOBILE ---------- */
+
+@media screen and (max-width: 480px){
+
+    #about{
+        padding: 20px 10px;
+    }
+
+    .aboutText{
+        margin: 8px;
+        padding: 15px;
+    }
+
+    .aboutText h1{
+        margin-bottom: 15px;
+    }
+
+    .aboutText p{
+        line-height: 1.6;
+    }
+
+    .styleBtn1,
+    .styleBtn2,
+    .styleBtn3{
+        width: 8px;
+        height: 8px;
+    }
+}
